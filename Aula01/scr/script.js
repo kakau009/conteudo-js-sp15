@@ -1,4 +1,3 @@
-@@ -0,0 +1,19 @@
 // Saída com innerHTML
 document.querySelector(".ex1").innerHTML = "Somente a dor coletiva gera união!";
 
