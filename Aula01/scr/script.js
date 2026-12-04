@@ -1,8 +1,8 @@
 // Saída com innerHTML
-document.querySelector(".ex1").innerHTML = "Somente a dor coletiva gera união!";
+document.querySelector(".ex1").innerHTML = "Gentileza gera Gentileza";
 
 // Saída com innerText
-document.querySelector(".ex2").innerText = "Somente a dor coletiva gera união!";
+document.querySelector(".ex2").innerText = "Gentileza gera gentileza";
 
 // Saída com alert()
 function exibirResultado() {
